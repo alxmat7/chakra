@@ -1,0 +1,33 @@
+CHAKRA
+SOFTWARE LICENSE AGREEMENT
+
+Copyright © 2026 Alex Mathew, with respect to the original software code authored by Alex Mathew.
+
+PERMITTED USE
+
+Permission is granted, free of charge, to download and use this application for personal, non-commercial purposes.
+
+RESTRICTIONS
+
+Except as expressly permitted by applicable law or separate third-party licenses, users may not:
+
+- Sell, rent, sublicense, or commercially exploit the application.
+- Modify, redistribute, or repackage the application without prior written permission.
+- Reverse engineer, decompile, or disassemble the proprietary portions of the application.
+- Remove or alter copyright, attribution, or licensing notices.
+
+THIRD-PARTY RIGHTS
+
+This license applies only to portions of the application for which Alex Mathew has the authority to grant such rights.
+
+The original board game, artwork, branding, third-party libraries, fonts, and other third-party components remain subject to their respective intellectual property rights and license terms.
+
+Nothing in this agreement restricts rights independently granted under applicable third-party licenses or applicable law.
+
+DISCLAIMER OF WARRANTY
+
+THE APPLICATION IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, AND NON-INFRINGEMENT.
+
+LIMITATION OF LIABILITY
+
+TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, IN NO EVENT SHALL THE SOFTWARE AUTHOR BE LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER LIABILITY ARISING FROM, OUT OF, OR IN CONNECTION WITH THE APPLICATION OR ITS USE.
