@@ -28,6 +28,14 @@ Download the latest Windows release from the [Releases](../../releases/latest) p
 
 Extract the downloaded archive and launch `Chakra.exe`.
 
+### Windows SmartScreen
+
+Chakra is an independently developed application and is not digitally signed. Windows may display a Microsoft Defender SmartScreen reputation warning when launching the application for the first time.
+
+If you have downloaded the application from this official project repository and the warning is only a SmartScreen reputation warning, you may select **More info → Run anyway** to proceed.
+
+Do not bypass warnings that identify a specific malware threat.
+
 ## Technical Overview
 
 The application is implemented in C++, with SFML providing graphics, window management and user interaction.
