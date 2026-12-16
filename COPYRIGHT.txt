@@ -1,0 +1,29 @@
+CHAKRA
+COPYRIGHT AND INTELLECTUAL PROPERTY NOTICE
+
+Copyright © 2026 Alex Mathew, solely with respect to the original, copyrightable software code authored by Alex Mathew. All rights reserved in that code, except as expressly permitted by applicable license terms or law.
+
+ORIGINAL BOARD GAME
+
+Chakra is an independently developed, non-commercial digital adaptation of the original board game.
+
+Original publisher: BLAM!
+Game designer: Luka Krleža
+Original illustrator: Claire Conan
+
+Publisher website: https://blam-edition.com/
+BoardGameGeek: https://boardgamegeek.com/boardgame/267378/chakra
+
+The original board game and its associated artwork, branding, and other protected materials remain the intellectual property of their respective rights holders.
+
+Certain visual assets have been adapted from the original board game artwork, including through the use of AI-assisted tools. No claim of copyright ownership is made by Alex Mathew over the original artwork or its modified versions.
+
+Publication on GitHub is undertaken with permission from BLAM!, subject to the requested attribution.
+
+This application is an independently developed adaptation and is not represented as an official product of BLAM!. Permission to publish does not imply sponsorship, certification, or endorsement.
+
+THIRD-PARTY COMPONENTS
+
+Third-party software, libraries, fonts, and other components remain subject to their respective copyright notices and license terms.
+
+Nothing in this notice restricts rights independently granted under applicable third-party licenses or applicable law.
